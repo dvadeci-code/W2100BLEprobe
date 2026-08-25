@@ -1,0 +1,30 @@
+W2100 BLE Probe – zostavenie APK cez GitHub
+============================================
+
+1. Na GitHube vytvor nový prázdny repozitár, napr. W2100BleProbe.
+2. Rozbaľ tento ZIP.
+3. Nahraj CELÝ OBSAH rozbaleného priečinka do koreňa repozitára.
+   Dôležité: v koreňovom priečinku GitHubu musí byť viditeľné:
+   - app/
+   - .github/
+   - build.gradle
+   - settings.gradle
+4. Potvrď upload cez Commit changes.
+5. Otvor kartu Actions.
+6. Otvor workflow "Build W2100 BLE Probe APK".
+7. Ak sa build nespustil automaticky, klikni Run workflow.
+8. Po úspešnom builde otvor výsledok workflow.
+9. V časti Artifacts stiahni "W2100BleProbe-debug-apk".
+10. Rozbaľ stiahnutý ZIP; vo vnútri je app-debug.apk.
+
+APK je testovacia/debug verzia a nie je publikovaná v Google Play.
+Android preto môže pri ručnej inštalácii vyžiadať povolenie na inštaláciu
+aplikácií z daného zdroja.
+
+Pred prvým testom:
+- W2100 neresetuj ani neodpáruj z HeyPlus.
+- HeyPlus úplne zavri.
+- Aplikácii povoľ Bluetooth/Nearby devices.
+
+Prvý test nič do hodiniek neposiela. Iba skenuje BLE, pripojí sa a počúva
+prichádzajúce notifikácie.

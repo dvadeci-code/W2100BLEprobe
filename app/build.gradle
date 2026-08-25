@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'sk.w2100.bleprobe'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'sk.w2100.bleprobe'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '0.1-test'
+    }
+}
